@@ -1,0 +1,57 @@
+{
+  "username": "toctizTTT",
+  "headerName": "TOCTIZ",
+  "role": "1 thg vibe coder",
+  "location": "Vinh Long, Vietnam",
+  "about": [
+    { "repo": "toctizTTT / toctizTTT", "message": "feat: animated contribution-square profile README", "date": "24 Dec 2026 GMT+7" },
+    { "repo": "toctizTTT / ObsLite-toctizCS", "message": "fix(nonwin): move TimedFrame type alias out of impl block", "date": "24 Dec 2026 GMT+7" }
+  ],
+  "stack": [
+    "Java",
+    "Python",
+    "Rust",
+    "HTML",
+    "Shell",
+    "Git"
+  ],
+  "projects": [
+    {
+      "name": "ObsLite-toctizCS",
+      "url": "https://github.com/toctizTTT/ObsLite-toctizCS",
+      "badge": "RUST APP",
+      "description": "Custom lightweight OBS capture & streaming tool written in Rust (based on 25Dark25/ObsLite).",
+      "role": "Maintainer",
+      "stack": "Rust, HTML, Shell",
+      "status": "Active"
+    },
+    {
+      "name": "toctizTTT",
+      "url": "https://github.com/toctizTTT/toctizTTT",
+      "badge": "PROFILE",
+      "description": "Animated contribution-square SVG profile cards with MP4 pixel avatar and daily GitHub Actions.",
+      "role": "Author",
+      "stack": "Node.js, SVG, CSS",
+      "status": "Active"
+    }
+  ],
+  "links": [],
+  "theme": {
+    "light": {
+      "card": "#FBF3EC",
+      "tile": "#F3E6DE",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "secondary": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
+    },
+    "dark": {
+      "card": "#140A0B",
+      "tile": "#1B0E10",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "secondary": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+    }
+  }
+}
