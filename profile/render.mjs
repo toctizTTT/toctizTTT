@@ -298,11 +298,25 @@ async function imageToGrid(imgPath) {
 
 async function loadAvatarFrames() {
   const SIZE = 40;
+  // 1. Prefer pre-extracted frames if already present (e.g. on GitHub Actions without ffmpeg)
+  try {
+    const existing = (await fs.readdir(AVATAR_FRAMES_DIR))
+      .filter((f) => /\.(png|jpe?g|webp)$/i.test(f))
+      .sort()
+      .slice(0, 16);
+    if (existing.length > 0) {
+      return await Promise.all(existing.map((f) => imageToGrid(path.join(AVATAR_FRAMES_DIR, f))));
+    }
+  } catch { /* no frames dir yet */ }
+
+  // 2. Otherwise extract up to 16 evenly-spaced frames from avatar.mp4 if ffmpeg is available
   try {
     await fs.access(AVATAR_MP4_PATH);
     try {
-      await fs.rm(AVATAR_FRAMES_DIR, { recursive: true, force: true });
-      await fs.mkdir(AVATAR_FRAMES_DIR, { recursive: true });
+      execFileSync('ffmpeg', ['-version'], { stdio: 'ignore' });
+      const tmpFramesDir = path.join(__dirname, '_tmp_frames');
+      await fs.rm(tmpFramesDir, { recursive: true, force: true });
+      await fs.mkdir(tmpFramesDir, { recursive: true });
       let fps = 6;
       try {
         const durOut = execFileSync('ffprobe', [
@@ -318,21 +332,21 @@ async function loadAvatarFrames() {
         '-y', '-i', AVATAR_MP4_PATH,
         '-vf', `fps=${fps.toFixed(4)},scale=200:200:force_original_aspect_ratio=increase,crop=200:200`,
         '-frames:v', '16',
-        path.join(AVATAR_FRAMES_DIR, 'frame-%02d.png')
+        path.join(tmpFramesDir, 'frame-%02d.png')
       ], { stdio: 'ignore' });
-    } catch { /* use pre-extracted frames if ffmpeg missing */ }
+      await fs.rm(AVATAR_FRAMES_DIR, { recursive: true, force: true });
+      await fs.rename(tmpFramesDir, AVATAR_FRAMES_DIR);
+      const files = (await fs.readdir(AVATAR_FRAMES_DIR))
+        .filter((f) => /\.(png|jpe?g|webp)$/i.test(f))
+        .sort()
+        .slice(0, 16);
+      if (files.length > 0) {
+        return await Promise.all(files.map((f) => imageToGrid(path.join(AVATAR_FRAMES_DIR, f))));
+      }
+    } catch { /* ffmpeg unavailable */ }
   } catch { /* no avatar.mp4 */ }
 
-  try {
-    const files = (await fs.readdir(AVATAR_FRAMES_DIR))
-      .filter((f) => /\.(png|jpe?g|webp)$/i.test(f))
-      .sort()
-      .slice(0, 16);
-    if (files.length > 0) {
-      return await Promise.all(files.map((f) => imageToGrid(path.join(AVATAR_FRAMES_DIR, f))));
-    }
-  } catch { /* no frames dir */ }
-
+  // 3. Fallback to single avatar.jpg
   try {
     await fs.access(AVATAR_PATH);
     return [await imageToGrid(AVATAR_PATH)];
