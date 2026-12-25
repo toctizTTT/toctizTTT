@@ -49,34 +49,34 @@
     <line x1="51" y1="86" x2="51" y2="302" stroke="#F08A80" stroke-width="2.5" class="branch-line"/>
     <g class="commit-row" style="animation-delay:0.00s">
       <rect x="44" y="80" width="14" height="14" rx="3" fill="#FBF3EC" stroke="#9A0B10" stroke-width="2.5"/>
-      <text x="76" y="91" font-size="14" font-weight="700" fill="#E1141A">2c9f39d</text>
-      <text x="154" y="91" font-size="14" font-weight="700" fill="#1E0B0C">toctizTTT/toctizTTT</text>
-      <text x="1244" y="91" text-anchor="end" font-size="13" fill="#7A5E5A">24 Dec 2026 12:40 GMT+7</text>
-      <text x="154" y="113" font-size="13" fill="#7A5E5A">fix(render): preserve pre-extracted MP4 avatar frames on CI</text>
+      <text x="76" y="91" font-size="14" font-weight="700" fill="#E1141A">fedd83b</text>
+      <text x="154" y="91" font-size="14" font-weight="700" fill="#1E0B0C">toctizTTT/ObsLite-toctizCS</text>
+      <text x="1244" y="91" text-anchor="end" font-size="13" fill="#7A5E5A">25 Dec 2026 03:27 GMT+7</text>
+      <text x="154" y="113" font-size="13" fill="#7A5E5A">chore(release): prepare v1.2.1</text>
     </g><g class="commit-row" style="animation-delay:0.20s">
       <rect x="44" y="134" width="14" height="14" rx="3" fill="#E1141A" stroke="#E1141A" stroke-width="2.5"/>
-      <text x="76" y="145" font-size="14" font-weight="700" fill="#E1141A">0400e0f</text>
-      <text x="154" y="145" font-size="14" font-weight="700" fill="#1E0B0C">toctizTTT/toctizTTT</text>
-      <text x="1244" y="145" text-anchor="end" font-size="13" fill="#7A5E5A">24 Dec 2026 12:38 GMT+7</text>
-      <text x="154" y="167" font-size="13" fill="#7A5E5A">chore: update profile cards</text>
+      <text x="76" y="145" font-size="14" font-weight="700" fill="#E1141A">72b7721</text>
+      <text x="154" y="145" font-size="14" font-weight="700" fill="#1E0B0C">toctizTTT/ObsLite-toctizCS</text>
+      <text x="1244" y="145" text-anchor="end" font-size="13" fill="#7A5E5A">25 Dec 2026 03:12 GMT+7</text>
+      <text x="154" y="167" font-size="13" fill="#7A5E5A">chore(win/encoder): remove unused WAIT_OBJECT_0 import</text>
     </g><g class="commit-row" style="animation-delay:0.40s">
       <rect x="44" y="188" width="14" height="14" rx="3" fill="#E1141A" stroke="#E1141A" stroke-width="2.5"/>
-      <text x="76" y="199" font-size="14" font-weight="700" fill="#E1141A">e55c8d9</text>
-      <text x="154" y="199" font-size="14" font-weight="700" fill="#1E0B0C">toctizTTT/toctizTTT</text>
-      <text x="1244" y="199" text-anchor="end" font-size="13" fill="#7A5E5A">24 Dec 2026 12:37 GMT+7</text>
-      <text x="154" y="221" font-size="13" fill="#7A5E5A">feat: add animated contribution-square profile README</text>
+      <text x="76" y="199" font-size="14" font-weight="700" fill="#E1141A">07479fb</text>
+      <text x="154" y="199" font-size="14" font-weight="700" fill="#1E0B0C">toctizTTT/ObsLite-toctizCS</text>
+      <text x="1244" y="199" text-anchor="end" font-size="13" fill="#7A5E5A">25 Dec 2026 03:11 GMT+7</text>
+      <text x="154" y="221" font-size="13" fill="#7A5E5A">perf(win,clips): apply P0/P1 smoothness, fence, timer, and thumbnail cache fixes</text>
     </g><g class="commit-row" style="animation-delay:0.60s">
       <rect x="44" y="242" width="14" height="14" rx="3" fill="#E1141A" stroke="#E1141A" stroke-width="2.5"/>
-      <text x="76" y="253" font-size="14" font-weight="700" fill="#E1141A">42f4b03</text>
-      <text x="154" y="253" font-size="14" font-weight="700" fill="#1E0B0C">toctizTTT/ObsLite-toctizCS</text>
-      <text x="1244" y="253" text-anchor="end" font-size="13" fill="#7A5E5A">24 Dec 2026 03:47 GMT+7</text>
-      <text x="154" y="275" font-size="13" fill="#7A5E5A">fix(nonwin): move TimedFrame type alias out of impl block</text>
+      <text x="76" y="253" font-size="14" font-weight="700" fill="#E1141A">b5cdab9</text>
+      <text x="154" y="253" font-size="14" font-weight="700" fill="#1E0B0C">toctizTTT/toctizTTT</text>
+      <text x="1244" y="253" text-anchor="end" font-size="13" fill="#7A5E5A">24 Dec 2026 12:41 GMT+7</text>
+      <text x="154" y="275" font-size="13" fill="#7A5E5A">chore: update profile cards</text>
     </g><g class="commit-row" style="animation-delay:0.80s">
       <rect x="44" y="296" width="14" height="14" rx="3" fill="#E1141A" stroke="#E1141A" stroke-width="2.5"/>
-      <text x="76" y="307" font-size="14" font-weight="700" fill="#E1141A">224b9af</text>
-      <text x="154" y="307" font-size="14" font-weight="700" fill="#1E0B0C">toctizTTT/ObsLite-toctizCS</text>
-      <text x="1244" y="307" text-anchor="end" font-size="13" fill="#7A5E5A">24 Dec 2026 03:33 GMT+7</text>
-      <text x="154" y="329" font-size="13" fill="#7A5E5A">chore: fix cross-platform clippy warnings for v1.2.0</text>
+      <text x="76" y="307" font-size="14" font-weight="700" fill="#E1141A">2c9f39d</text>
+      <text x="154" y="307" font-size="14" font-weight="700" fill="#1E0B0C">toctizTTT/toctizTTT</text>
+      <text x="1244" y="307" text-anchor="end" font-size="13" fill="#7A5E5A">24 Dec 2026 12:40 GMT+7</text>
+      <text x="154" y="329" font-size="13" fill="#7A5E5A">fix(render): preserve pre-extracted MP4 avatar frames on CI</text>
     </g>
   
 </svg>
